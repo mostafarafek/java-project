@@ -1,0 +1,98 @@
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:3:	NoPackage:	All classes, interfaces, enums and annotations must belong to a named package
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:3:	ShortClassName:	Avoid short class names like Cart
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:3:	AtLeastOneConstructor:	Each class should declare at least one constructor
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:4:	ImmutableField:	Field 'items' may be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:6:	MethodArgumentCouldBeFinal:	Parameter 'product' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:6:	MethodArgumentCouldBeFinal:	Parameter 'quantity' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:7:	LocalVariableCouldBeFinal:	Local variable 'item' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:16:	MethodArgumentCouldBeFinal:	Parameter 'productId' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Cart.java:22:	LocalVariableCouldBeFinal:	Local variable 'item' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\CartItem.java:1:	NoPackage:	All classes, interfaces, enums and annotations must belong to a named package
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\CartItem.java:2:	ImmutableField:	Field 'product' may be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\CartItem.java:3:	ImmutableField:	Field 'quantity' may be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\CartItem.java:5:	MethodArgumentCouldBeFinal:	Parameter 'product' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\CartItem.java:5:	MethodArgumentCouldBeFinal:	Parameter 'quantity' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:4:	NoPackage:	All classes, interfaces, enums and annotations must belong to a named package
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:4:	ShortClassName:	Avoid short class names like Main
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:4:	UseUtilityClass:	This utility class has a non-private constructor
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:5:	NcssCount:	The method 'main(String[])' has a NCSS line count of 61.
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:5:	CognitiveComplexity:	The method 'main(String[])' has a cognitive complexity of 41, current threshold is 15
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:5:	CyclomaticComplexity:	The method 'main(String[])' has a cyclomatic complexity of 15.
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:6:	ShortVariable:	Avoid variables with short names like sc
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:6:	CloseResource:	Ensure that resources like this Scanner object are closed after use
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:6:	LocalVariableCouldBeFinal:	Local variable 'sc' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:7:	LocalVariableCouldBeFinal:	Local variable 'manager' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:8:	LocalVariableCouldBeFinal:	Local variable 'cart' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:15:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:16:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:17:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:18:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:19:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:20:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:21:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:23:	LocalVariableCouldBeFinal:	Local variable 'choice' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:25:	AvoidLiteralsInIfCondition:	Avoid using literals in if statements
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:26:	LocalVariableCouldBeFinal:	Local variable 'p' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:27:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:29:	AvoidLiteralsInIfCondition:	Avoid using literals in if statements
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:30:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:31:	ShortVariable:	Avoid variables with short names like id
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:31:	LocalVariableCouldBeFinal:	Local variable 'id' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:32:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:33:	LocalVariableCouldBeFinal:	Local variable 'qty' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:35:	ShortVariable:	Avoid variables with short names like p
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:35:	LocalVariableCouldBeFinal:	Local variable 'p' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:39:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:41:	AvoidLiteralsInIfCondition:	Avoid using literals in if statements
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:42:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:43:	ShortVariable:	Avoid variables with short names like id
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:43:	LocalVariableCouldBeFinal:	Local variable 'id' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:45:	AvoidLiteralsInIfCondition:	Avoid using literals in if statements
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:46:	LocalVariableCouldBeFinal:	Local variable 'item' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:47:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:49:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:50:	AvoidLiteralsInIfCondition:	Avoid using literals in if statements
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:51:	AvoidInstantiatingObjectsInLoops:	Avoid instantiating new objects inside loops
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:51:	AvoidInstantiatingObjectsInLoops:	Avoid instantiating new objects inside loops
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:51:	AvoidFileStream:	Avoid instantiating FileInputStream, FileOutputStream, FileReader, or FileWriter
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:52:	AvoidInstantiatingObjectsInLoops:	Avoid instantiating new objects inside loops
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:53:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:55:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:57:	AvoidLiteralsInIfCondition:	Avoid using literals in if statements
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:58:	ShortVariable:	Avoid variables with short names like in
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:58:	AvoidInstantiatingObjectsInLoops:	Avoid instantiating new objects inside loops
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:58:	AvoidInstantiatingObjectsInLoops:	Avoid instantiating new objects inside loops
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:58:	AvoidFileStream:	Avoid instantiating FileInputStream, FileOutputStream, FileReader, or FileWriter
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:59:	LocalVariableCouldBeFinal:	Local variable 'items' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:60:	LocalVariableCouldBeFinal:	Local variable 'item' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:63:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Main.java:65:	SystemPrintln:	Usage of System.out/err
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:1:	NoPackage:	All classes, interfaces, enums and annotations must belong to a named package
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:1:	DataClass:	The class 'Product' is suspected to be a Data Class (WOC=0.000%, NOPA=0, NOAM=5, WMC=6)
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:2:	ShortVariable:	Avoid variables with short names like id
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:2:	ImmutableField:	Field 'id' may be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:3:	ImmutableField:	Field 'name' may be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:4:	ImmutableField:	Field 'price' may be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:7:	ShortVariable:	Avoid variables with short names like id
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:7:	MethodArgumentCouldBeFinal:	Parameter 'id' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:7:	MethodArgumentCouldBeFinal:	Parameter 'name' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:7:	MethodArgumentCouldBeFinal:	Parameter 'price' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:7:	MethodArgumentCouldBeFinal:	Parameter 'stock' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\Product.java:19:	MethodArgumentCouldBeFinal:	Parameter 'stock' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:3:	NoPackage:	All classes, interfaces, enums and annotations must belong to a named package
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:3:	AtLeastOneConstructor:	Each class should declare at least one constructor
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:4:	ImmutableField:	Field 'catalog' may be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:6:	MethodArgumentCouldBeFinal:	Parameter 'product' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:10:	ShortVariable:	Avoid variables with short names like id
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:10:	MethodArgumentCouldBeFinal:	Parameter 'id' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:18:	ShortVariable:	Avoid variables with short names like id
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:18:	MethodArgumentCouldBeFinal:	Parameter 'id' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:18:	MethodArgumentCouldBeFinal:	Parameter 'quantity' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:19:	ShortVariable:	Avoid variables with short names like p
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:19:	LocalVariableCouldBeFinal:	Local variable 'p' could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:23:	ShortVariable:	Avoid variables with short names like id
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:23:	MethodArgumentCouldBeFinal:	Parameter 'id' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:23:	MethodArgumentCouldBeFinal:	Parameter 'quantity' is not assigned and could be declared final
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:24:	ShortVariable:	Avoid variables with short names like p
+C:\Users\mostafa rafik\Documents\my project\Shop\Shop\ShopManager.java:24:	LocalVariableCouldBeFinal:	Local variable 'p' could be declared final
+LoosePackageCoupling	-	No packages or classes specified
